@@ -1,5 +1,13 @@
 # Issues Cerrados
 
+## #3: Update maven.yml
+**Creado:** 2025-06-23T06:58:04+00:00
+**Cerrado:** 2025-06-23T06:58:14+00:00
+
+Sin descripción
+
+---
+
 ## #2: Actualización de documentación y estructura del proyecto
 **Creado:** 2025-06-23T00:43:02+00:00
 **Cerrado:** 2025-06-23T00:45:46+00:00
